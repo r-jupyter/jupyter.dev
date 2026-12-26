@@ -1,0 +1,33 @@
+Package: jupyter.dev
+Title: Develop and Release the Packages of 'r-jupyter'
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Romain", "François", email = "romain@tada.science",
+        role = c("aut", "cre")),
+    person("tada.science", role = "cph")
+  )
+Description: Tools for the developers of the 'r-jupyter' packages, which
+    extend 'Jupyter' from R, and of the 'JupyterLab' extensions that go with
+    them. Opens the issue that lists the steps of a release: on 'GitHub',
+    'conda-forge' and 'CRAN', and in the browser with 'JupyterLite'.
+License: MIT + file LICENSE
+URL: https://github.com/r-jupyter/jupyter.dev
+BugReports: https://github.com/r-jupyter/jupyter.dev/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.6.0)
+Imports:
+    cli,
+    curl,
+    desc,
+    gh,
+    jsonlite,
+    rlang,
+    tools,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
