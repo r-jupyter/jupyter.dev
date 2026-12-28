@@ -46,7 +46,9 @@
       * [ ] Pixi environments of r-jupyter: take it from conda-forge
       * [ ] Finish & publish blog post
       * [ ] Add link to blog post in pkgdown news menu
-      * [ ] Share on social media
+      * [ ] Share on Bluesky
+      * [ ] Share on LinkedIn
+      * [ ] Share on Mastodon
       
       CRAN, once hera >= 1.0.0 is there:
       
