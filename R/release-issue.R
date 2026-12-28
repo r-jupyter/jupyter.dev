@@ -253,7 +253,9 @@ checklist_then <- function(facts) {
     ),
     todo("Finish & publish blog post", minor),
     todo("Add link to blog post in pkgdown news menu", minor),
-    todo("Share on social media", minor)
+    todo("Share on Bluesky", minor),
+    todo("Share on LinkedIn", minor),
+    todo("Share on Mastodon", minor)
   )
 }
 
